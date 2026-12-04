@@ -69,6 +69,7 @@
 			<Item Name="Convert data into CAN Frame type.vi" Type="VI" URL="../Tree/Convert data into CAN Frame type.vi"/>
 			<Item Name="Populate Tree.vi" Type="VI" URL="../Tree/Populate Tree.vi"/>
 			<Item Name="Update Trace Tree.vi" Type="VI" URL="../Tree/Update Trace Tree.vi"/>
+			<Item Name="Update Trace Tree V2.vi" Type="VI" URL="../Tree/Update Trace Tree V2.vi"/>
 			<Item Name="Convert RAW data with DBC.vi" Type="VI" URL="../Tree/Convert RAW data with DBC.vi"/>
 			<Item Name="Auto Scroll Tree.vi" Type="VI" URL="../Tree/Auto Scroll Tree.vi"/>
 			<Item Name="Map the Signals and Frames.vi" Type="VI" URL="../Tree/Map the Signals and Frames.vi"/>
@@ -86,6 +87,11 @@
 			<Item Name="New data getter.vi" Type="VI" URL="../Tree/New data getter.vi"/>
 			<Item Name="Filter new tree data.vi" Type="VI" URL="../Tree/Filter new tree data.vi"/>
 			<Item Name="Evaluate Row.vi" Type="VI" URL="../Tree/Evaluate Row.vi"/>
+			<Item Name="Map the Signals and Frames V2.vi" Type="VI" URL="../Tree/Map the Signals and Frames V2.vi"/>
+			<Item Name="dbc_info.ctl" Type="VI" URL="../Tree/dbc_info.ctl"/>
+			<Item Name="UI_references.ctl" Type="VI" URL="../Tree/UI_references.ctl"/>
+			<Item Name="Dlg Add Signal.vi" Type="VI" URL="../Signal_Dialog/Dlg Add Signal.vi"/>
+			<Item Name="Convert RAW data with DBC V2.vi" Type="VI" URL="../Tree/Convert RAW data with DBC V2.vi"/>
 		</Item>
 	</Item>
 	<Item Name="Measurement UI.vi" Type="VI" URL="../Measurement UI.vi"/>
