@@ -64,6 +64,7 @@
 			<Item Name="Programatic Scroll.vi" Type="VI" URL="../Programatic Scroll.vi"/>
 			<Item Name="Update Table.vi" Type="VI" URL="../Update Table.vi"/>
 			<Item Name="Open Help PDF.vi" Type="VI" URL="../Open Help PDF.vi"/>
+			<Item Name="Logging_info.ctl" Type="VI" URL="../../CAN-LIN Raw Bus Capture/Logging_info.ctl"/>
 		</Item>
 		<Item Name="Tree" Type="Folder">
 			<Item Name="Convert data into CAN Frame type.vi" Type="VI" URL="../Tree/Convert data into CAN Frame type.vi"/>
