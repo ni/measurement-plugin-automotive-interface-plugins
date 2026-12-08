@@ -92,7 +92,7 @@ To add signals:
 
 After confirming, the **Database file valid?** indicator and the **Database Information** area provide feedback on the database and selection. **Frames in database** reports the number of frames in the selected database context; **Signals selected** reports the number selected for monitoring, not the total number available in the database.
 
-![Database information](img/database_loaded.png)
+![Database information after loading a CAN database](img/database_loaded.png)
 
 The 200-signal limit applies to decoded signal monitoring, not to the raw bus capture or raw file logging.
 
@@ -133,7 +133,7 @@ The **Trace window** displays raw bus data independently of the database or sele
 
 Switch to the **Signal table** tab to monitor the selected decoded signals. Values are updated from incoming frames matching the database definitions. Units are shown where available. Raw data is still captured even when the Signal table is selected.
 
-![Signal table with 16 selected signals](img/signal_table.png)
+![Signal table with decoded signals](img/signal_table.png)
 
 | Column | Description |
 | --- | --- |
@@ -208,9 +208,14 @@ CSV is useful for inspecting or processing raw traffic using a text editor, spre
 
 ### TDMS format
 
-TDMS is suitable for measurement data workflows and subsequent inspection using TDMS-compatible tools. The screenshot shows a recorded raw bus log opened for inspection.
+TDMS is suitable for NI measurement data workflows and for replay or post-processing of recorded raw bus traffic. When TDMS logging is enabled, the plugin writes the raw captured frames continuously to disk.
 
-![Example TDMS raw bus log](img/tdms_example.png)
+To access CAN data from a TDMS recording, use tools or examples that understand the recorded bus format, for example:
+
+- **ADAS Replay/HIL** for replay-based workflows.
+- The LabVIEW example **`Replay CAN Frames from TDMS Logfile.vi`**.
+
+This is the recommended path when you want to work with the recorded CAN frames again inside NI tooling.
 
 ## Stopping the plugin
 
