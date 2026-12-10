@@ -58,6 +58,7 @@
 			<Item Name="Generate Filename.vi" Type="VI" URL="../Generate Filename.vi"/>
 			<Item Name="Get Data Client Wrapper.vi" Type="VI" URL="../Get Data Client Wrapper.vi"/>
 			<Item Name="Save CAN data.vi" Type="VI" URL="../Save CAN data.vi"/>
+			<Item Name="Update Trace.vi" Type="VI" URL="../Update Trace.vi"/>
 			<Item Name="Save data to file.vi" Type="VI" URL="../Save data to file.vi"/>
 			<Item Name="SortByID.vi" Type="VI" URL="../SortByID.vi"/>
 			<Item Name="Set and Wait to Restart Completion.vi" Type="VI" URL="../Set and Wait to Restart Completion.vi"/>
