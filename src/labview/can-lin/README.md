@@ -50,7 +50,7 @@ The panel consists of four main areas:
 
 - **Configuration:** bus type, interface, communication settings and optional CAN database.
 - **Control:** sorting, filtering, logging settings, database information, pause and clear trace.
-- **Trace window / Signal table:** raw bus frames or selected decoded signals.
+- **Trace window / Signal table:** raw bus frames in the bus.
 - **Status:** communication state and bus error information.
 
 ## How to configure the plugin
@@ -140,7 +140,7 @@ The plugin connects to the selected bus and starts listening. The plugin status 
 
 ### Trace window
 
-The **Trace window** displays raw bus data independently of the database or selected signals. The new trace view is a flat table rather than a tree with decoded child rows.
+The **Trace window** displays raw bus data independently of the database or selected signals. The trace shows the latest 10k datapoints. The new trace view is a flat table rather than a tree with decoded child rows.
 
 ![Raw bus capture during acquisition](img/raw_trace.png)
 
